@@ -4,20 +4,20 @@ An AI-powered tool that analyzes a candidate's digital presence across Resume, L
 
 ---
 
-## 📌 Features
+##  Features
 
-- 📄 Resume PDF Skill Extraction
-- 💼 LinkedIn Profile Analysis
-- 🐙 GitHub Profile Analysis
-- 🧠 AI Employability Score
-- 🎯 Skill Gap Detection
-- 🚀 Career Recommendation Engine
-- 📊 Interactive Dashboard
-- 📥 CSV Report Export
+-  Resume PDF Skill Extraction
+-  LinkedIn Profile Analysis
+-  GitHub Profile Analysis
+-  AI Employability Score
+-  Skill Gap Detection
+-  Career Recommendation Engine
+-  Interactive Dashboard
+-  CSV Report Export
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - Python
 - Streamlit
@@ -29,7 +29,7 @@ An AI-powered tool that analyzes a candidate's digital presence across Resume, L
 
 ---
 
-## 📊 Output
+##  Output
 
 - Resume Score
 - LinkedIn Score
@@ -40,7 +40,7 @@ An AI-powered tool that analyzes a candidate's digital presence across Resume, L
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ```bash
 pip install -r requirements.txt
