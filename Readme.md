@@ -1,4 +1,4 @@
-#  AI Digital Footprint Analyzer
+#  🚀AI Digital Footprint Analyzer
 
 An AI-powered tool that analyzes a candidate's digital presence across Resume, LinkedIn, and GitHub to generate an Employability Score and Career Insights.
 
